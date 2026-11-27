@@ -1,0 +1,28 @@
+{
+  "name": "blyx-luhn-digits",
+  "displayName": "Luhn Digits for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Validate a sequence of decimal digits against the Luhn check digit, including its final digit.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/luhn_digits.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-luhn-digits.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "luhn_digits": {
+    "prefix": "luhn_digits",
+    "body": "luhn_digits(${1:digits})",
+    "description": "Luhn Digits \u00b7 Validate a sequence of decimal digits against the Luhn check digit, including its final digit."
+  },
+  "Import luhn_digits": {
+    "prefix": "use_luhn_digits",
+    "body": "use vendor::luhn_digits::luhn_digits;",
+    "description": "Import the installed Luhn Digits module"
+  }
+}
