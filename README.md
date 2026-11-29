@@ -6,6 +6,9 @@ Validate a sequence of decimal digits against the Luhn check digit, including it
 
 Data integrity, identifiers and formats · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-luhn-digits](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-luhn-digits.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-luhn-digits)
+
 ## Function
 
 ```blyx
